@@ -41,6 +41,10 @@
 
 
 - next steps: 
+    - install dotenv to the root
+    - configure path for dotenv in each of the project, to inject env from project's root, and not the local root
+    - add a .env file the root directory
+
     - setup postgres, on aiven (neon failed connecting several times), get the connection string <done>
     - add a common db package  
     # prisma setup (latest version - 8) 
@@ -74,6 +78,10 @@
                 >> "@repo/backend-common" : "workspace:*" as dependencies
         - finally a global pnpm install
 
+    - also add the db connection string to the root .env
+    - connect to db, before db operations.  
+    - db.connect(url : process.env.DATABASE_URL);
+
     - At this point <done>
         >> we have:
             - common db package, to be shared across apps
@@ -87,12 +95,7 @@
             - db client ready to be used across app.
 
     - also:
-    - add zod and define schemas for all register, login, and create room endpoints
-    
-- install dotenv to the root
-- configure path for dotenv in each of the project, to inject env from project's root, and not the local root
-- add a .env file the root directory
-
+    - add zod and define schemas for all register, login, and create room and chat endpoints <done>
 
 
 - Now, 
